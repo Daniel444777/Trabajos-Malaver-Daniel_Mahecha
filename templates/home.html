@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block titulo %}Inicio - Mi sitio{% endblock %}
+
+{% block contenido %}
+  <h1>{{ saludo }}</h1>
+  <p>Bienvenido a mi primera página con Django templates.</p>
+
+  <ul>
+    {% for item in lista_items %}
+      <li>{{ item }}</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

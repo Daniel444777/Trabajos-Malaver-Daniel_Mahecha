@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% block titulo %}Mi sitio{% endblock %}</title>
+  {% block css_extra %}{% endblock %}
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="{% url 'myapp:home' %}">Inicio</a>
+      <a href="{% url 'myapp:about' %}">Acerca</a>
+    </nav>
+  </header>
+
+  <main>
+    {% block contenido %}{% endblock %}
+  </main>
+
+  <footer>© 2025 - Mi proyecto</footer>
+  {% block js_extra %}{% endblock %}
+</body>
+</html>
